@@ -23,7 +23,7 @@ This is the common engineering instruction document. It establishes standing dev
 
 ## 2. Specification, architecture and project knowledge
 
-Keep three authoritative documents in each model repository:
+Keep three authoritative documents at the root of each model repository. Fill in the supplied starter documents in place as the project develops:
 
 - **`SPECIFICATION.md`** — purpose, capabilities, intended behavior, scientific foundations, assumptions, supported uses and limitations.
 - **`ARCHITECTURE.md`** — components, state ownership, data flows, interfaces, dependencies, chosen technologies and design rationale.

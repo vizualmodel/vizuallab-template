@@ -1,19 +1,19 @@
-# VizualModel — Model Starter Template
+# VizualLab Template
 
 > *"There is a lot in the world—and your world—that can be understood by building a model of it. AI now gives you the power to do just that."*
 
 **VizualModel** is an open, agent-native framework for building computational models that people can visually explore, interrogate, and modify. Rather than trapping logic inside rigid applications or brittle spreadsheets, a VizualModel project pairs a clean, verifiable simulation core with interactive animations, executable scenario guides, and structured interfaces for AI agents.
 
-Use this repository as a starting point to build a new model from scratch—or pull its conventions and skills into an existing simulation project.
+Use this repository as a starting point to build a new computational model with VizualLab—or pull its conventions and skills into an existing simulation project. VizualLab provides the shared shell for the model's visualization, controls, Guide, and optional agent connection.
 
 ---
 
 ## Quickstart (5 Minutes)
 
 1. **Create your project from this template**
-   Click **Use this template** on GitHub (or clone directly):
+   Clone the template into your project directory:
    ```bash
-   git clone [https://github.com/vizualmodel/model-template.git](https://github.com/vizualmodel/model-template.git) my-model
+   git clone https://github.com/vizualmodel/vizuallab-template.git my-model
    cd my-model
    ```
 
@@ -21,8 +21,10 @@ Use this repository as a starting point to build a new model from scratch—or p
    Launch your preferred agentic coding environment (e.g., Antigravity, Claude Code, Cursor, Codex, or GitHub Copilot). The agent will automatically read `AGENTS.md` and discover the modeling, validation, and visual-stack skills in `.agents/skills/`.
 
 3. **Describe the system you want to model**
+   Fill in the starter documents at the repository root: [`SPECIFICATION.md`](SPECIFICATION.md), [`ARCHITECTURE.md`](ARCHITECTURE.md), and [`VALIDATION.md`](VALIDATION.md). These become your project's authoritative documents; keep them at the root as the model evolves.
+
    Start with a plain-language prompt describing the real-world process, mechanism, or question—or provide an existing spreadsheet or specification. For example:
-   > *"Read `AGENTS.md` and `docs/vizualmodel-charter.md`. Let's draft `SPECIFICATION.md` and `ARCHITECTURE.md` for an animated 2D model of a 6-station assembly line with buffer queues, takt times, and random machine stoppages."*
+   > *"Read `AGENTS.md` and `docs/vizualmodel-charter.md`. Let's fill in the root `SPECIFICATION.md`, `ARCHITECTURE.md`, and `VALIDATION.md` for an animated 2D model of a 6-station assembly line with buffer queues, takt times, and random machine stoppages."*
 
 4. **Review the blueprint, then build and verify**
    Your agent will establish explicit assumptions and validation checks before generating code, keeping the mathematical core strictly separate from the visual observers and UI controls.
@@ -32,18 +34,17 @@ Use this repository as a starting point to build a new model from scratch—or p
 ## What's Inside
 
 ```text
-vizualmodel/model-template
+vizuallab-template/
 ├── README.md                    # You are here
 ├── AGENTS.md                    # Agent workflow rules, reporting style, and skill routing
+├── SPECIFICATION.md             # Project scope, physics/rules, and non-goals
+├── ARCHITECTURE.md              # Core, observer, and command boundaries
+├── VALIDATION.md                # Validation checks, units, and limits
 ├── .agents/
 │   └── skills/                  # Curated skills for modeling, visual stacks, validation, and review
 └── docs/
-    ├── vizualmodel-charter.md   # Core scientific and architectural philosophy
-    ├── vizuallab-concept.md     # VizualLab shell, Guides, scenarios, and agent Bridge design
-    └── templates/
-        ├── SPECIFICATION.md     # Starter template for scope, physics/rules, and non-goals
-        ├── ARCHITECTURE.md      # Starter template for core, observer, and command boundaries
-        └── VALIDATION.md        # Starter template for sanity checks, units, and limits
+    ├── vizualmodel-charter.md    # Core scientific and architectural philosophy
+    └── vizuallab-concept.md      # VizualLab shell, Guides, scenarios, and agent Bridge design
 ```
 
 ---
